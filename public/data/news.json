@@ -1,6 +1,43 @@
 {
-  "last_updated": "2026-11-30T18:54:44.080325+00:00",
+  "last_updated": "2026-12-02T01:55:07.891954+00:00",
   "items": [
+    {
+      "id": "4b6e864a4b76",
+      "title": "European energy firm Orr\u00f6n Energy secures 2.1GW of grid connection offers for data center projects in Germany",
+      "summary": "In addition to 1.8GW of battery energy projects",
+      "url": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-01T17:17:05+00:00",
+      "tags": [
+        "energy_policy"
+      ],
+      "relevance_score": 0.1
+    },
+    {
+      "id": "d4ccc24c3f21",
+      "title": "Sponsored: Beyond AI load smoothing: Why the industry is missing the real grid threat",
+      "summary": "\"AI load smoothing has emerged as a buzzword for managing massive power spikes\"",
+      "url": "https://www.datacenterdynamics.com/en/opinions/beyond-ai-load-smoothing-why-the-industry-is-missing-the-real-grid-threat/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "tags": [
+        "energy_policy"
+      ],
+      "relevance_score": 0.1
+    },
+    {
+      "id": "a558bfb3c850",
+      "title": "NextDC (ASX:NXT) Sydney Growth Plan: Joint Venture Option, Capacity and Outlook Explained - Kalkine Media",
+      "summary": "NextDC (ASX:NXT) Sydney Growth Plan: Joint Venture Option, Capacity and Outlook Explained&nbsp;&nbsp;Kalkine Media",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN3g2c3pjYkRkM19aSzdsLU0zd1h3bkVjck91d0sxOE90RzdKVzVLdXFFbkhKcl9PMnRWZnI5bGFFNkxMcUc0dE9JeUFyU01LNE1JTnBfaXcyZ2NJdzlFN3FxT2JwcmlEZ05oMUpkZTl5dG1RamMxTS1vMnhqVFl4dHRWdGtsRkRVOU5DeDY0dlFwLWFDY250eTR1SGw5cDcydkJId0RWQl9fU2ZfaU5IYWhMbWtrX1oyaEcwVERBR0lMTlQ0SndvNGJOenFpOGIzUldsRThOUUducGs?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-25T00:59:00+00:00",
+      "tags": [
+        "nextdc",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
     {
       "id": "4392df0dd29c",
       "title": "NextDC Freezes Projects Near Residential Areas, Could Sell Sites After Melbourne Backlash - Mingtiandi",
@@ -12,6 +49,68 @@
         "nextdc"
       ],
       "relevance_score": 0.3
+    },
+    {
+      "id": "42f8686bb2c4",
+      "title": "NEXTDC Limited [ASX:NXT] announces its Annual General Meeting in Sydney, Australia, 20 November 2026 - TradingView",
+      "summary": "NEXTDC Limited [ASX:NXT] announces its Annual General Meeting in Sydney, Australia, 20 November 2026&nbsp;&nbsp;TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZEpMTjE3VGk4UXd6YWdhb0ttVURuVUM0REpqdWlzQk10UFJKNV9jNHVncU9uSDl0RENLSE5vbUZJSmozUlV6dzV0TTZieWQxU3dpSFZ2OTFOZmt6dFNVWC15UEhkaUtDTm45Mk5oV0ZWXzl2SEw0NUZRRHRsYVhhRnZnd2p3c0pnREh0aldTd21laXNoalk0N2tLZnpEZkxXdHZLenNNMnN4bDBvX1k5ZnNzclpQeXhXaUFnWllUWVZiSU1DY1lMVzJIZ2s0NWhxMUtFTWswUkFMVTUtVnlLWG96Q00?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "tags": [
+        "nextdc",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "93bdf65895bf",
+      "title": "NEXTDC lifts FY27 guidance, weighs S4 joint venture - Certified Strategic",
+      "summary": "NEXTDC lifts FY27 guidance, weighs S4 joint venture&nbsp;&nbsp;Certified Strategic",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVU9JbFZKMUxmY1RJeEZnTHQ0eFBjZXpweU81ZjVOc1RCRThMNzhSY2RWanBXaWJ5SlNtbGRISjhFRHd4ZHhURWZqc2hxbWEtVmtleU5RMzAtNDFPLWR1cmtXS01XYkpmYkhTSjBzei1admlXWFhJU25YWW9NQ0x2b21SQ3ZxQ3RxWXFhamN2OF93Uk0?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "62d219c2f9e1",
+      "title": "NextDC raises FY27 earnings guidance following capex review - Telecompaper",
+      "summary": "NextDC raises FY27 earnings guidance following capex review&nbsp;&nbsp;Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTF9xYlhVTFF1T0lFQlZueEswbVVfMGR6XzhmREY0UEROdGwyR3lyQjVQZFQ5LTFwUGFpbmhIUXVQWEd1bkppZ0ZBblNMYUdWdHBWZU1Ja3Z1Nk0tSVBHalVQdE9BVDJ4Zk52RHdzMFdlRkVRYUZwbkR2WVBPR1dHSENPM01HclFwTlRvVVFqTng2cDAzaUVzWjRHV3pPbk8zanlDNw?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-20T05:09:41+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "c237cf32edd2",
+      "title": "Macquarie Data Centres eyes 200MW campus in Sydney, Australia - Data Center Dynamics",
+      "summary": "Macquarie Data Centres eyes 200MW campus in Sydney, Australia&nbsp;&nbsp;Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmZjS2NuUGVuX0tvUFJjal95XzE2V0wwWmxsMnVLQ1h6RUNGM0dhd2E0M294Rl95MnV2MzQzQ0VUT3BtUUZaVkk1ZGR3V0VPZzk5ZmhpdWFnakpueHVVSWRTYjRLYVl6RzJNRHNSa3BlVzlVNHkyWU9DeG41Rldja01FVG12OHZuWlBxeHJBNXJMckRBR094S3BPNDVmZnd3T3FGMVlGVQ?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "tags": [
+        "nsw"
+      ],
+      "relevance_score": 0.2
+    },
+    {
+      "id": "56563eed0c3c",
+      "title": "AirTrunk and European Energy Australia Advance >1 Gigawatt Hunter Renewables and Storage Partnership - AirTrunk",
+      "summary": "AirTrunk and European Energy Australia Advance >1 Gigawatt Hunter Renewables and Storage Partnership&nbsp;&nbsp;AirTrunk",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckhsZ1RkbGVHazJUYlBQYTR4Q3pFbHJETG9aeG1wU0NPWEdtY3puMlpuMzMxbHE2aWh3THpVV2xteEdhQ21XY2staW9nYlFVRWxQSFVFTkFKSmpROGh4Y3lyU3VQQkRxSVBzSmZlMzNuTWVUTkc2YXRVdjczREZZR0w2YS1XUzVDNWl3WVJySlZoVmJBOWtLQjlHZWkzWTJRTm9QczNiSXpGWUxoNXAwNFlUWm96b3h2Zm43NThR?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "tags": [
+        "airtrunk",
+        "energy_policy"
+      ],
+      "relevance_score": 0.4
     },
     {
       "id": "246bece0cb7a",
@@ -27,17 +126,114 @@
       "relevance_score": 0.4
     },
     {
-      "id": "56563eed0c3c",
-      "title": "AirTrunk and European Energy Australia Advance >1 Gigawatt Hunter Renewables and Storage Partnership - AirTrunk",
-      "summary": "AirTrunk and European Energy Australia Advance >1 Gigawatt Hunter Renewables and Storage Partnership&nbsp;&nbsp;AirTrunk",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckhsZ1RkbGVHazJUYlBQYTR4Q3pFbHJETG9aeG1wU0NPWEdtY3puMlpuMzMxbHE2aWh3THpVV2xteEdhQ21XY2staW9nYlFVRWxQSFVFTkFKSmpROGh4Y3lyU3VQQkRxSVBzSmZlMzNuTWVUTkc2YXRVdjczREZZR0w2YS1XUzVDNWl3WVJySlZoVmJBOWtLQjlHZWkzWTJRTm9QczNiSXpGWUxoNXAwNFlUWm96b3h2Zm43NThR?oc=5",
-      "source": "Google News: AirTrunk",
-      "published_at": "2026-11-12T08:00:00+00:00",
+      "id": "165f8afd8d55",
+      "title": "NextDC boss \u2018mortified\u2019 as rivals raid shares during $1.5bn Melbourne project upheaval - The Australian",
+      "summary": "NextDC boss \u2018mortified\u2019 as rivals raid shares during $1.5bn Melbourne project upheaval&nbsp;&nbsp;The Australian",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMDh6YzlwQkFQZUxoOGhkTzB4Qzg4akJiNnFwTGItZEF4ZmJDbG1LcVJva29xSmJ1Mng1cVdweDBKUXJMWlRJT0h4ekdCdGZESFpQQjlvYzNEUWlJTlQ3SFcyZVE1S3lZNHd5TWItTGN1WG5zZjRCSFBPVGV0a3ZnaGU4ZGd1ajMtWVZZamhBQ1hYMWwxTHc3cV9wVWZDU0dkcS16Q1R3Wm54QVZ5MWhjQ1VpaDdBeEROdWs0YW1fM2N6eTJWcUQ3TDVnM0xYXzQ5NVpfTnRlMHFvTExEcnhIRmFDZmNCdGxxNGd3dWVnOWd1LUFveWJFeFpyQjluMFZUYnNvMmlic1NsTnlnRmw1UFpzNVlZSmtSMk1rNA?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-10T08:00:00+00:00",
       "tags": [
-        "airtrunk",
-        "energy_policy"
+        "nextdc"
       ],
-      "relevance_score": 0.4
+      "relevance_score": 0.3
+    },
+    {
+      "id": "e281b1f22a15",
+      "title": "NextDC pauses uncontracted projects after Australian data centre woes - Reuters",
+      "summary": "NextDC pauses uncontracted projects after Australian data centre woes&nbsp;&nbsp;Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOXR4amNEbFVfM09oMjdIRmM5YjZWT0hnTVFXQ3cxUndoUTd2SzFzWVJOSzc5MGF6ZUJTYnJyNVp5Qzg3OC1iUlFkMkZnVlNjOEk3M1FMTi1IWldQYXJEakV1VURCSFpSNWlWaktWMG01aXY5dkRtUXZSSnFBZktIVzJPVnczcHpDUE4tSTE0NlJMN0pPRkl1OGl6UTJFREw0Y1NZcDRzMUV6NFd3ODF1SUJBamZmN0h6aW80UkRtdjV6Zw?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "3a6f06dc2b2e",
+      "title": "Digital Realty, Goodman Buy 9.9% of NEXTDC in Stock Market Raid - Bloomberg.com",
+      "summary": "Digital Realty, Goodman Buy 9.9% of NEXTDC in Stock Market Raid&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlQtUDc5SHBHZ2MwYS02b1prNUtZY3JBM09NeTd6TW9LYlJUZjlQXzkyMFpBRmFyalZYTGExRHY2RE5zdFZTNGZIa3hQQXUwLUFyMl9JcXVVQkt0bGVDY2NsOXhRb2g0TnREMDNiLU80amdkNEtBc3kzQmRKQ0c5S1RZRW82T3IxMGhRektVc2M1bXFsb21vLUxCOWcycUEtbktrNEJodWtnUW93RjcxRmNn?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-08T08:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "5dbfed6f2fcc",
+      "title": "NEXTDC Relocates FY26 AGM Venue to Hilton Sydney on 20 November 2026 - Kalkine",
+      "summary": "NEXTDC Relocates FY26 AGM Venue to Hilton Sydney on 20 November 2026&nbsp;&nbsp;Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZWpuTDBubE1naXFZbW9xV25pNXhGdkFVemdibm9PODE2R0RDcW1oN0tIMHVndTBwWjBVZnptTWNJRmFLakhINFFYZ0JHeU1YekF4UndPTm9Lc1dHLWZCR1RBc0JlN0ZHOFpHVm8xQnpiN2ZodXlfWU5DMkhPdkRqU2pjVXk3ZE9rV2xTTkJ5dDJmY0VYYmQzaXk3a3haOVlsLVllX1FqcWhvX0h3NTZF?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "tags": [
+        "nextdc",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "443d6e34af69",
+      "title": "NEXTDC Moves FY26 AGM Venue to Hilton Sydney - The Globe and Mail",
+      "summary": "NEXTDC Moves FY26 AGM Venue to Hilton Sydney&nbsp;&nbsp;The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSW5MWjhCQ3dETWMyOFkzcDRJLTRfaXAxS01MVE82YVduMFppVEhmTURSSElLb1RmcW9HQklWcEp5UmpMc0ZYT1FPOGY3TlZHMF9YZFlGVldIdWt0a2I3TVlOazJ3NUZacUd0N1VOdTFBWGQxV2RBUXY2TENXdVFDLU93a2JZRXdHbDQxXzd1WEZfNDFWVDBYdGtPVE1NZkFULVhRS0xRY0JDNzdwVGltMHJOUFNzMnN1RlBlOFRxcXAxRndOdTFGRzRB?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "tags": [
+        "nextdc",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "19813cb78d37",
+      "title": "NextDC prepares for takeover battle after Goodman share raid - AFR",
+      "summary": "NextDC prepares for takeover battle after Goodman share raid&nbsp;&nbsp;AFR",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbjlsajlGTVBFSHJlVXE4VF9vWGtUaXdpQ196NzRMNzBvR2NNWUNFOElXQjNhekNJeEtJbGFib2NYbFVEQUVBUkVSaW1YbE5ZVDRxckdRUFkxYzBJdy1tUWExUTIwTEplN0ozRTFpYjhfejZ1NDkyUjA0Rmgzd3kxSzJJRFhsWjJjLTRYRkEyN1M1TmlFVlg1VDVhNnhBVUw2NEQ2T3duOHJhZENmYzJkRl9uTQ?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "365efdcf3ee4",
+      "title": "Aftermarket raid: Embattled data centre company NextDC\u2019s shares soar - SMH.com.au",
+      "summary": "Aftermarket raid: Embattled data centre company NextDC\u2019s shares soar&nbsp;&nbsp;SMH.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMWdNSVN2RzMtbGxkYmMxR2ExYjZEaFVLak1fOTVzY2p2MVdyNlVPb2JUeFdfWGdkbkdRWkdRUkozVmFwZEh5dTJ4ci1aSkxWUUVaWE5RY0FfZ0NOQ3NtU2xDcEh5M2VJdmg1eEVZQmJpSkJmYk5lOFVTalRRZ1NYcVRYQWF6ajdibWtZeDMwblBwbmxaMkI4VHNtRWVQM3VYWGM1T3Q2Z01SU2lod0V0TFM5VklaUGNGckJ0S2RhcFpjU24wTXZzVE9n?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "acc433d3afc2",
+      "title": "Data centres could use twice the power of all the houses in Sydney - AFR",
+      "summary": "Data centres could use twice the power of all the houses in Sydney&nbsp;&nbsp;AFR",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjdHYnhQalJnY1N5Q084blNLLUZCWUdLM21GM1hYd3c3SzdxUndVS2poQWtXbDZSQlowLTJqRTJ3dnZrek1zNFR5TFBmalFJeVdCSFpudElVdnpreGdQU0VIOTgzbWN5VGFUdnpiR3BRb29xcFVxMjUxbkpneWNYUHVfRmluRVF3dV84Q3pIakxkSjNXNE9nemk0dzNwbC0yZXNJVE5LemhMbERaYTZULWdIb2lsYl83OFhKQ3hGbnlNMGdUU3c?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "tags": [
+        "nsw"
+      ],
+      "relevance_score": 0.2
+    },
+    {
+      "id": "c589ef6ef8ac",
+      "title": "Australia's NEXTDC rallies; calls Goodman, Digital Realty share bid 'opportunistic' - Reuters",
+      "summary": "Australia's NEXTDC rallies; calls Goodman, Digital Realty share bid 'opportunistic'&nbsp;&nbsp;Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVh5SG9razFnOGFEb2I5OFBxYXhHQ1R2OE0tMmxITnhHekRJc2FtSjRFOFQtQzNJMFFSZUs2OTRtejFKNzdXV3lQZkRNRFE0Vm5kbUZ5SGowTTdUaHo0YjhjdWlMQWdJT0JNX2FTanNJczBmUktsZnY0QURzRnFDMEJETkFuajItb1hWRmptN1lwdW5yZDdCSUdWR0FNV0NadVE0NnRQSzZNLVpnbHc5MHBFWXZQc01GcW9JS3lHRlRiWFJkMXIzZGJoVWwxUQ?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
     },
     {
       "id": "c8c945821760",
@@ -61,6 +257,165 @@
       "published_at": "2026-10-29T07:00:00+00:00",
       "tags": [
         "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "0030b4d979ab",
+      "title": "coNEXA to invest AU$250m in recycled water network to supply NextDC\u2019s S4 Sydney - W.Media",
+      "summary": "coNEXA to invest AU$250m in recycled water network to supply NextDC\u2019s S4 Sydney&nbsp;&nbsp;W.Media",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXZGQURwOUMxWkItWldkZmloV04zdkEwV2NpWXM4VjlFdTF0X3RkRHc5OTk3WTlmQVJnbjlJdm1FV1QyY3pIU3AyZXhaaTJsUW1xd3RiZ3FhUzNzR2xaWkU0ejQ4NUwtcVFrbzJ6N1k2YkpMQXVxQUdKMlRZRHV1ZTJ0c3NMT0NPWS1waXJFX1VYUGFMTjN0NURn?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "tags": [
+        "nextdc",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "6a465d6c0c8c",
+      "title": "NEXTDC drops recycled water at its M4 Melbourne campus - Certified Strategic",
+      "summary": "NEXTDC drops recycled water at its M4 Melbourne campus&nbsp;&nbsp;Certified Strategic",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2RrQVJ3N2tidmtFYlQwRDFpTGlSRFNXTS1VeFFfeXFBZURRQjNKTzBRcUp0QjNYaXB5R1ljMmNsN2JjdzUxc1NPLVZqWHFILVlFcDJkaFhzWnlRM1hHZlY5Vm4xQWc2eTlKYlhJQTl4ZERuTFpJRTF2a09vVm9jQ2JBQVZFdlktUnl5ak5QeVc4OHVRZkRLWVlub1REUQ?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "7f038929c0d9",
+      "title": "coNEXA invests A$250mn in recycled water for NextDC Sydney - ET Datacenters",
+      "summary": "coNEXA invests A$250mn in recycled water for NextDC Sydney&nbsp;&nbsp;ET Datacenters",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeTRPdHhlRmNjM1ZKd1dLd1ljb3VnaThyb1V2cHd5Slp5QkEwMGpYV01sTUgwTDZxMmpJZ0VveGpCRF9mLU9PWlVzSE9lOEwwZExnYzJRTjZJUVR6NktRa3U3clZSRGRCR0kwTTNqMkRrcHVJRnlRR0JQblFmUlNJQW9kMlJGd0luWUUzUVBXQUVnZnphZGVzeDIta2JSZzdvbDg2Xy1oOEpHQVQ1TEM4UUVXcFdqcl9tcXVkWTVjMTEzYnZudmZWY3ZVMms0NHVyVWJFNnFoZXNxVF90bHJ2cHlpVmQ4UdIB6wFBVV95cUxQMElKd2p3QmF4M1Y4WkR0Mno1YVZYdldvaWJlNVBKaHc3YzZQcjNoM3oxRHhzaXBtVDJTUHRHOU94d1d0OUlqcktSSXNnWTdMQWdDd0VuUjJqM29XQTJmeDdJbmdXQTJ2NFNEY2JrQ0pDZkVKanJtX0FvOWhOZ3M3WU1JVDJ0WEgtUUJmNng0eWpGc1NnUk91S1dvc3JZeGN6d1I2ZnltTWVtdFdwMm1JZ010ZjFiZm0xdExoSFRGUmZhdlZaMWlKejhGQXEzczliRjRud1kwWDk5azBzeGdnVTJOY1oyd05PTGY4?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-29T07:00:00+00:00",
+      "tags": [
+        "nextdc",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "91943b8c8150",
+      "title": "coNEXA to invest AUD 250 mln in Sydney recycled water network to supply NextDC - Telecompaper",
+      "summary": "coNEXA to invest AUD 250 mln in Sydney recycled water network to supply NextDC&nbsp;&nbsp;Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUVVWU0JwU0p0SXNBXzNWc2lfT0hLNERieWFsX0hJTUJxcUI5T3A3Rk9hakMxMTVwNjAxYlJBWWNxMUlxbGpXRWZZSF9xa1dJVlJPSllhcmY1akdqQTZOdHZWcThISDFtbzZMY0dfR25zUVcyTnQ3clBIelVFMU93M2kxM2RLN0dOV1I1aTNNckV5Q0ZoRzRXWDhLQlNDRW9mYnYxZEVzemNlVWtCcllCZW1iT3ZjREVqYVJvcnR3?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-29T05:43:47+00:00",
+      "tags": [
+        "nextdc",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
+      "id": "1622e62f2188",
+      "title": "NextDC CEO Scroggie\u2019s bonus axed, chairman to step down in M3 fallout - AFR",
+      "summary": "NextDC CEO Scroggie\u2019s bonus axed, chairman to step down in M3 fallout&nbsp;&nbsp;AFR",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXpwNXA0Q3ZDbGdQb2pEN1JJVTdTX05fTWVuNDJNNUFjYXJxaVc3VktIQXFpV3FLRjdmVlJHNkllY2tTNVRRWVNKTmR2OGZLQ1M4TENlMmdTd0RYT01ZSjB6eEdrTzlRdEdyR2NrSEtPUklpWWZhZHpvQXB5dnJtRk9hV0t0alVyRFRtNnNSc1JsQ0JzT1JZb2tqRVVSUDBYQnhSTTNiUEpUVkJIbFlGSjBTZHFzVy12cHZ5bnV2enJsT3FP?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-26T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "ec10aff4671b",
+      "title": "Australia's NEXTDC CEO to forgo fiscal 2027 bonuses after forecast cut, project delay - Reuters",
+      "summary": "Australia's NEXTDC CEO to forgo fiscal 2027 bonuses after forecast cut, project delay&nbsp;&nbsp;Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNVlqelZrbGVQSEZ6STZ1TUpGd19BNlZDSlJJbXpTNTBvcUFQN05qY0ZwNnRsNkZMeDFTVWxTMGd2MTBGMG9sbk1pZ29uaXMxWDNNUXNhYUZXTFlUcno2QWtkZ2ZjVFMyZXFERTJlZzRmUWNfOEhHNkdwZ1pJUWtma1lKQVljQmFQbGVPSmNVMnBqSEt4Q19acDVHSmxmSG5xcFlqMU5nc1BGZE1keU93cUpDYWdTSGd2X2hxRDBmdFJTYlBVQnUwWGo3YnN0QzZL?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-25T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "2168ca4fd417",
+      "title": "Nextdc CEO to Forgo Bonus After Australia Data Center Delay - Bloomberg.com",
+      "summary": "Nextdc CEO to Forgo Bonus After Australia Data Center Delay&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMU9nZGFBem9LVkFmV2J4S3F0aTBvUHJSZ0E1SjVqU2gxeFZ1XzVaUDhmYjZJNDBGeHNsaDZOaTFmWmdTRG9wTFFCMVVWaWhidWFUdWxSVUV0aG5aVUpGb3ZPOXVzczFhZ3NjQjNnMGU2ZmNWMl9UODE5NmRudWU1b1I3am5xeS1wWHBlTzhyeDhrOElGOXV2X1RPQ2dQUkhkcDlMQThJWW5pY2FuQlQ4emZrNjIxQQ?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-25T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "3ae3414d2d68",
+      "title": "More new power is queued for Australia's grid than it runs - Certified Strategic",
+      "summary": "More new power is queued for Australia's grid than it runs&nbsp;&nbsp;Certified Strategic",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZTFnWUdnMm9DVlk3SkJyM2NwSTFlQUU3TDBoalpadUxnUXdOc2pEUi1NNEFsa282aTFnZmJyWUVWY0FtVmpxVWExRnVZMlVBQk1BWXFKXzNQdTJPNEI3cU95Qk9wZWxtYjU3eHZJbVFac0tOTTNyWTF6VmkwMEtURnpBTWMwM0lmUUJ3NWd5bWg?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-22T07:00:00+00:00",
+      "tags": [
+        "energy_policy"
+      ],
+      "relevance_score": 0.1
+    },
+    {
+      "id": "b6c04894dc01",
+      "title": "NextDC: Neighbourhood power pole dispute wipes billions in value off Australian data centre giant - Nine.com.au",
+      "summary": "NextDC: Neighbourhood power pole dispute wipes billions in value off Australian data centre giant&nbsp;&nbsp;Nine.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSVNoVTk3bzQ0Q3Z2NW1FTUwxam9qQ0FwWWVCQ0Z6R3FmblhEMHFtRlNaVjB6YnRUN0dHdWRxZkg0MG9kN3NfWDQ2S2VydnByVXhNQ0N4UGZGXzRwMFZRQ1VRWEdHZnd5dUxBZm1vM01QYzc3cVBVdUQ4UGgzVkRjNlhxQkVtd3ZURElRa3NJaHFLcWlmZ0JMRUxUZDFzbElzS1pBRFFUQzZsY1ZxbFNYOGJEMHdUR3Y3ZG1YTWFUOERFTzh0WXdMS2wxb29Ca2Y0aUhtaFlXa1NiSmg2Q3Y4VkJMV2l2TVM2V2RKNlBTaXRwQQ?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "c98cee6aee58",
+      "title": "Nextdc\u2019s Data Center Delays Sound Warning for Industry - Bloomberg.com",
+      "summary": "Nextdc\u2019s Data Center Delays Sound Warning for Industry&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclhfMHItaHN1eWJTc0JZdUktbFdpb3BMSDB4OHl2eVNZNGd5NG1PQm1SRTBNdWNBZXRVdlk3Q0VGemdzeG9zNHNSX09GdUs0RWVETE5kVFd4LUZqeXVTbzJzVDdudm5GMmMwYWhaYmh0dlpwYU5xbDloa0tkUkxMM3dtQkEzNUlHZGphYU9vNFNqQkxIZXQtVW5jZkFYQkV6Q3c0UmNkcUxtUC02RXY2ckNoRzl5Zw?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "b192f3a4c45e",
+      "title": "Nextdc Claws Back Losses after Profit Warning Prompts Plunge - Bloomberg.com",
+      "summary": "Nextdc Claws Back Losses after Profit Warning Prompts Plunge&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzFQNW5GUWpqSG5TT01DcDF0eU5qMXhaRHQ4eEF4ak5VQk1CRXdSeUVuWUNqM2d1c1hxQWtKbGpFcmZCM2VpSl9FUzBWc2M4ZmQwOUw5TVRKMVpvaklybFJaT2J6UHNuN2RacktfTFZkaTMyajJfV3c4MGZZV19SY0d6ZklFOHVQRlN5b1NDQ2tmX204eG1hczg5d3ZvSlpTVlR3TmZLbmtfWkRHdl9kUQ?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "36bb15331e07",
+      "title": "Australian AI data centre operator NextDC shares shed 42% on revenue delay, future plans on hold - Reuters",
+      "summary": "Australian AI data centre operator NextDC shares shed 42% on revenue delay, future plans on hold&nbsp;&nbsp;Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONWJyOF9XbWhodGFsMWVRYUhMYzlCUDRMR2ZqRDdTdTFsOTJZWVdTcS1sRTg1UldzbkMyN1JTMkFmWkpJT0s0NkVnOWgyeXNlRnMwOVlXX3RueEt4SkJ6OTU2em5yZzBpS3o5Q3paWUk1WjJLNXhrUjQ4bGhUb2xjSHYzOTV4N3lreHREMkFBa0F3bVpJdE9VMHg4d0d4ZWJJbVFEX2xZM0xyOU9PMWItaXItTUVSWWlid003RExodnIxUFE?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "8258867e0315",
+      "title": "Nextdc Shares Plunge 44% After Public Backlash Hits Data Center - Bloomberg.com",
+      "summary": "Nextdc Shares Plunge 44% After Public Backlash Hits Data Center&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2cycW1CNXNjRGR3blYyX0w5SWpPYURMTUFCQ1l6M1lJRUlPcHB6NHM3MncxQy1wYXBkeW12eC1lTmJHMXhPNWJUeXNTcFR3cEZLMmlCamtNcEZCbHpLbVN2aXJNM0lDWmZKemsyX0p3N05hMXBVdVFiOEhrQl82ZVBMRWFmanZqUHJabnQzUWJFYnI3Sl9QVGprLVNSVDFxNFlkb0dSX1JBMVZrY2NwMVM2ams?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-20T07:00:00+00:00",
+      "tags": [
+        "nextdc"
       ],
       "relevance_score": 0.3
     },
@@ -97,6 +452,18 @@
       "published_at": "2026-10-02T07:00:00+00:00",
       "tags": [
         "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "cf5690fd1fef",
+      "title": "NEXTDC wins DCA Innovation Achievement for Liquid Cooling - NEXTDC",
+      "summary": "NEXTDC wins DCA Innovation Achievement for Liquid Cooling&nbsp;&nbsp;NEXTDC",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR05PUENya3BESVMzR2VSNEhxX0dIdExiNDFaSGVKOEJUanAwNzRaOTBRRmxNT1dTeFhXcHptZVZnaFhRblFkQXdmeHJiQWdmbkpEaE1IM3B4aS1ZaEJ2TGlyVzFKcUxBOVBsbFJqaFdpXzBZQlBVSVhYQjdxbWxkZGt2VVlUem9SbVZnVUxB0gGeAUFVX3lxTFBmTzlmWG5ucmFPTU1lVU95YW9vM2ZMaVJwUEp0Y2tCX1I4RGtGcl9KSFZnNTdSX2RBb2NBRFFTZG5IMmxKSkFaVnM1ZnYyMlk0b1FNN3gtQkJweHVfU2c1SnNqYTZtODIzOGkwaHlrQV9nUFotX1ZnQVNmelpLTkJYWnM5QmlWSUd6THp4WHgxTmZDZG5WeU5pSGtqU253?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-09-10T07:00:00+00:00",
+      "tags": [
+        "nextdc"
       ],
       "relevance_score": 0.3
     },
