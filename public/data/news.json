@@ -1,27 +1,147 @@
 {
-  "last_updated": "2026-12-03T06:51:18.411891+00:00",
+  "last_updated": "2026-12-04T14:37:06.843775+00:00",
   "items": [
     {
-      "id": "12a6d8c2d429",
-      "title": "Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus",
-      "summary": "Sign 15-year PPA with unnamed frontier AI lab",
-      "url": "https://www.datacenterdynamics.com/en/news/vistra-diamondback-and-helix-form-jv-to-develop-486mw-bridge-to-grid-power-solution-for-texas-data-center-campus/",
+      "id": "87c0c70f8a47",
+      "title": "ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center",
+      "summary": "Project being developed as part of a joint venture between Vistra, Diamondback Energy, and Helix",
+      "url": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center/",
       "source": "Data Centre Dynamics",
-      "published_at": "2026-12-02T17:44:47+00:00",
+      "published_at": "2026-12-04T13:10:55+00:00",
       "tags": [
         "energy_policy"
       ],
       "relevance_score": 0.1
     },
     {
-      "id": "4392df0dd29c",
-      "title": "NextDC Freezes Projects Near Residential Areas, Could Sell Sites After Melbourne Backlash - Mingtiandi",
-      "summary": "NextDC Freezes Projects Near Residential Areas, Could Sell Sites After Melbourne Backlash&nbsp;&nbsp;Mingtiandi",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXBzQ1ZkODFyT1g3YXJBWHFLVHJqdEtCVGN3Y2gyZFlYWjVtSFZtLVJRd1VuWGNhV2Y4eDZhZlAzWVpna25IQWU3LUZNcnVaMGo1T3lKanpKc0Z1bWRrNndRRHNxdnpEbGk4S3FrX1ItYmlLVWd5YTZlcTZyamRUNjhwS08zMWdVdkVlbTFGTG1FQ1puX3ctT3hpM2RzSkZwY0h0bGhSLTFCZVI5Z213elR3?oc=5",
-      "source": "Google News: NEXTDC",
-      "published_at": "2026-11-23T08:00:00+00:00",
+      "id": "b412b5ecf8eb",
+      "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor - Data Center Dynamics",
+      "summary": "Vocus-occupied data center in Sydney sold to Australian real estate investor&nbsp;&nbsp;Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmpPelRDOFZuTnByaGVfeHFNOTEyMkxsYl9SR2otc00yS1lwNW5fY0hCWG9qV1FCajZkQUVhcFEwMXEzdmRhNEZ5VW5PYUYxZDBTNEw1QUg5c2djQXg0SU4zVGR0SWtUNHFYd3U4bTI5Yi1CWWZyRE9vNENPZ25PQnM3bV82T1Z6UnVUZHZSMTlFUjNYUUVCbmhMRVN5aU5PbUpMRGpObGNXRVNEbVM2SmFQRmVaU3FiN2RpRg?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-12-04T12:53:06+00:00",
       "tags": [
-        "nextdc"
+        "nsw"
+      ],
+      "relevance_score": 0.2
+    },
+    {
+      "id": "8da8fc1b322f",
+      "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor",
+      "summary": "Former Metronode facility changes hands again",
+      "url": "https://www.datacenterdynamics.com/en/news/vocus-occupied-data-center-in-sydney-sold-to-australian-real-estate-investor/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-04T12:46:25+00:00",
+      "tags": [
+        "nsw"
+      ],
+      "relevance_score": 0.2
+    },
+    {
+      "id": "b78f9d7d87e3",
+      "title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+      "summary": "Company planning new campuses in Tokyo and Osaka, and further projects in 'regional Japan'",
+      "url": "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-04T11:45:21+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "74a4991342a1",
+      "title": "AirTrunk To Invest $20B In Japan AI Data Centers By 2029 - Forbes Middle East",
+      "summary": "AirTrunk To Invest $20B In Japan AI Data Centers By 2029&nbsp;&nbsp;Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVkN1cW03M21rc2RkRHlxN0VTMTBNWFJWSjNsSzRkVkFJNngwZjRKaXhROWVyaURMVkd4eUpveGxSdldPbUgwRGxnbGxLaUNBNEFTczk1Z0hZUHpJQk9DWERFUDk0b0NZT1pYM2RsZi14WG1wc1dLMVlNVzY5N203bWo3cjlVSkdTMExWYXZySnNYR0NqSDc5R25qMTQtN2h0TEQ2TDBVRU9HOFRRVEd0bkJMOWZfbmNHUmFsZGVrd244SEdKM2tUWm9saERUY3NpY2FnamVKd3pzUnJsQWJ3?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-12-04T11:10:25+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "2e7a063236ae",
+      "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+      "summary": "Expected to last through to June 30 2027",
+      "url": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-04T10:38:03+00:00",
+      "tags": [
+        "energy_policy"
+      ],
+      "relevance_score": 0.1
+    },
+    {
+      "id": "9f812d7845c7",
+      "title": "Sponsored: Huawei Digital Power advances grid-forming validation with Fraunhofer IWES and launches a BESS value quantification tool developed in collaboration with VDE",
+      "summary": "Combining VDE FNN-based grid-forming testing with transparent techno-economic analysis with VDE to support grid stability and battery storage bankability",
+      "url": "https://www.datacenterdynamics.com/en/product-news/huawei-digital-power-advances-grid-forming-validation-with-fraunhofer-iwes-and-launches-a-bess-value-quantification-tool-developed-in-collaboration-with-vde/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "tags": [
+        "energy_policy"
+      ],
+      "relevance_score": 0.1
+    },
+    {
+      "id": "f987bdb079b4",
+      "title": "AirTrunk plans about US$20bil for Japan data centre buildout - Free Malaysia Today",
+      "summary": "AirTrunk plans about US$20bil for Japan data centre buildout&nbsp;&nbsp;Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUmVWbDdoSVQza3FuSnRVOWdPU0hpX3pKQkUyak1ZQjBxTU9FbVNXc0YzN1daR2dXUmRNR0ZOTTlmUTcxV25uQTROVkFNRkxuSXZEc2ZuZ3RpZTdVMktZSVpxbEY4N2ItYXIzbko1aU93VFphd1d6N1dQaG9HZG12ZVBNM1U4M1hrajhiMkpZdTNUcGRpM3VJRW1teXZ0NndKd1NvMFFKT3JRaFBMNXdUY2ZDOExCWjJtdUlTZVRMQm4?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-12-04T05:17:00+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "2fd7616ac2e6",
+      "title": "AirTrunk plans $30B Japan data centre expansion - grafa.com",
+      "summary": "AirTrunk plans $30B Japan data centre expansion&nbsp;&nbsp;grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWFIVUJnNVduc21EZlFoTnhfWjZtTXdJeWMxMGUtNlNzdVZPQ3JKTGI4OHMwSjFaampIT05RVWdoclI1akJHMzJNeE8xYVdzMzBjNG9kb1pOVXJIeWdxVEp1SFZkR2dEczhPWm16VHVsaDlqQWt6dXY3ekx6cThDYW1pelVEUQ?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-12-04T03:56:58+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "93370ef2b299",
+      "title": "AirTrunk plans about US$20 billion for Japan data centre build-out - The Business Times",
+      "summary": "AirTrunk plans about US$20 billion for Japan data centre build-out&nbsp;&nbsp;The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmxjVmhrSGg5Vi15a1lZMWo5LXZJVW9QU1p2UHVpaTVFR2JwT1o3X0djaU91SzN1RWdQS21YdDdkNFJiYldxQkZ3WFNLc1N6TWVHNUJrblRnT21XMWZQLVlWTDFmYWRpaWo4cF9jNDJjbVdFUURKamM3d2g3RllPSzI1NFh0aW10MXk5aWZYRTRldWVQcVFHSmZYYWdocy11T2hiRENHZEVVUGY3?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-12-04T03:42:00+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "d7dc51721cd6",
+      "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout - Bloomberg.com",
+      "summary": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-12-04T02:18:00+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "713ca0e82875",
+      "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout - Bloomberg.com",
+      "summary": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-12-04T02:18:00+00:00",
+      "tags": [
+        "airtrunk"
       ],
       "relevance_score": 0.3
     },
@@ -32,18 +152,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdzVSV3NNamtqRTR2QVhFX0g3eXZiTEhWNFlUdEhqU1J3TnBhUHVxSlVFd0toV0MwRUFPaGRITWJFbnp1QVQ2cjNXeWtTanZCbUQ5cGV6ZVliRkFrT1FOdTlHMWZ0UWJMRUFQdnhsOGNPekJtcTdJT2FOczVISUJfLW1OVnQ3ZEo5dHV6a1pOVVNqb2JfTkM5UGVON0tGUkNRaTllbnQ1ZU5VYy1MZUticFk5WXVvRkFha0pmT013NG9QVWM?oc=5",
       "source": "Google News: Sydney DC",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "tags": [
-        "nsw"
-      ],
-      "relevance_score": 0.2
-    },
-    {
-      "id": "11c1ae2db681",
-      "title": "Stockland\u2019s 444 MW Sydney Data Center Plan Enters Public Review - Unite.AI",
-      "summary": "Stockland\u2019s 444 MW Sydney Data Center Plan Enters Public Review&nbsp;&nbsp;Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekJpMzdnLTZGb1lDanpGYkJkSnYyajFYa3psYkJhb1F1TmJ1ZGs5YTlSbUdaMnYyWU1TT0tOVW9wLUhxQ05RYy1yLXZaWnFnQlpiWURWVklMZGVCc3ZkYXRJb3FHQVBaUVJsZXNWbmNTbks1UHVnYWhFOVhQWHRtaVZtbWdIMGlzYXA5eg?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-11-19T17:51:03+00:00",
       "tags": [
         "nsw"
       ],
@@ -125,9 +233,9 @@
       "relevance_score": 0.4
     },
     {
-      "id": "469d12f2f59e",
-      "title": "AirTrunk Signs Renewables Deal to Power Australian Data Center - Bloomberg.com",
-      "summary": "AirTrunk Signs Renewables Deal to Power Australian Data Center&nbsp;&nbsp;Bloomberg.com",
+      "id": "1975f054c892",
+      "title": "AirTrunk Signs Renewables Deal to Power Australian Data Center - Bloomberg",
+      "summary": "AirTrunk Signs Renewables Deal to Power Australian Data Center&nbsp;&nbsp;Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3hZRlg2WjRXUjlsYlJ1bUtHRjB1VEQxZFNESjQ3ay0zVkhqVW5IR1RHSmdHbC1rbEMzSWRHVUw3R3RnZ0szS05YZTVydVZfVXJMcW1GRHlFZU5CQkxQWV9HU0pMZ0gwOFJIVXh1UmNWX3NhZGpVZ3dLeWFiVm9FdkI4LVB4NW54bnY0X1RaeTRlMTRMNmJwSEdzUUVJWmRUY0cwN2tISXRVaVpWS21Ub2wzWQ?oc=5",
       "source": "Google News: Sydney DC",
       "published_at": "2026-11-11T08:00:00+00:00",
@@ -199,18 +307,6 @@
       "relevance_score": 0.2
     },
     {
-      "id": "d275cc7e2c65",
-      "title": "Stockland Scraps Plans for Data Center in Sydney Logistics Precinct - marketscreener.com",
-      "summary": "Stockland Scraps Plans for Data Center in Sydney Logistics Precinct&nbsp;&nbsp;marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlkYXQzeWJtSVU1Q2tKaFMzQ2JKRHFLbG5VSE5mSWROS043YnBKdU8tZ1c4aHo4cWlZS3F1eGVJSEhFNnZvRHNqRmlCbHoxRk92QXBqUkdibVF6TnQ0OWNsSno2V0tVR1pBMWRSQVBhZHRQNGxPYUg5cnE3ejlOd2dDV21YWDlYbDlpcDhwM3lKQXNIVjN4TXlNaUhrcUItWDNWUTFna29sd3JpNWg5bjFSY2s0Nk1Scy1yQQ?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-11-08T08:00:00+00:00",
-      "tags": [
-        "nsw"
-      ],
-      "relevance_score": 0.2
-    },
-    {
       "id": "9765723b1061",
       "title": "Stockland Scraps Sydney Data Center Plans After Local Backlash - Bloomberg.com",
       "summary": "Stockland Scraps Sydney Data Center Plans After Local Backlash&nbsp;&nbsp;Bloomberg.com",
@@ -274,6 +370,19 @@
       "relevance_score": 0.4
     },
     {
+      "id": "64d19428f246",
+      "title": "Australia's AirTrunk bags $3 billion green loan to expand Sydney data centre - ET CIO",
+      "summary": "Australia's AirTrunk bags $3 billion green loan to expand Sydney data centre&nbsp;&nbsp;ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEVIZXZwSEdJOEtDeXJHc3lfbDl4blNsYjVrNEh1dV9QTndwQy1uWko5ZHpZYXlPMEtNdGVRNE0zclNXWXRRekU1MktqenZNanB0T0dMWWVqNnNjMmZmbVN6VzdGVzNVUUl6Z0ZyNWZscUxOYnJuNC1nTldMT1BwU2RUMFJFNExHN21iZDdsRk9jMy1hbnRqTW9vWnN2aEhYblREN0NWZTVlTEZ3dlVLSWY3b081eGJjVDlYY2kzblRDeHdGRnE3YnJoWDlXSGtxc3N6YW9FeU9hUdIB3wFBVV95cUxPWjM4TXBsYzI3azFSYTFQRmNaelhqU3Bsel9xNHB6RzBKNVdlZTUtSERRNjhPR2JidXkteTUzQVZ0b3huWnlrVnAzMEJFYkktMGdtNVQ4MWFYeUhDeEdKcUhuM3l0YlF0ZDQtTEZtRTZGN2p1Mmp2QlE3cXFPN2toV2g3bk5oVmJyNVBjdUlWRlBoakExNE5hcm1TRW9wdW9fYnpQTW1fNXhuRFRvUFpwdHZPeFB2V1BEV01WeUR0b2UzelFqanVIa1dKLXB0dThUR0QyeXRyT0YxNC1fQ1Zn?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-10-27T07:00:00+00:00",
+      "tags": [
+        "airtrunk",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
       "id": "e465a1a82708",
       "title": "AirTrunk secures AU$4.25 billion green loan for Sydney data centre - ET Datacenters",
       "summary": "AirTrunk secures AU$4.25 billion green loan for Sydney data centre&nbsp;&nbsp;ET Datacenters",
@@ -287,9 +396,9 @@
       "relevance_score": 0.5
     },
     {
-      "id": "b70102425fcb",
-      "title": "AirTrunk Secures $3 Billion Green Loan for Sydney Data Center - Bloomberg.com",
-      "summary": "AirTrunk Secures $3 Billion Green Loan for Sydney Data Center&nbsp;&nbsp;Bloomberg.com",
+      "id": "0db2e38bb441",
+      "title": "AirTrunk Secures $3 Billion Green Loan for Sydney Data Center - Bloomberg",
+      "summary": "AirTrunk Secures $3 Billion Green Loan for Sydney Data Center&nbsp;&nbsp;Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEhwd1VUMmpCZ0pXN1ZiZ05BX21lS0xiLTRhRzlTQzFwOU4waE9fMmxpSlBNcXpyODM3bWNjY2tKM3VhWmczeEtrTXpQWlF0RmF0VkpsLVB5bk5NLVJLTm1IXy1Ma19oRTdKNVVNdHlrSEVHYVNRVXV5WEs2RGVucV9IVnliWXk0M05kWVVLQzMyZk42Z051N01fNDhEWFdzQUtMbHdHaVRzUFNfcjFzeA?oc=5",
       "source": "Google News: Sydney DC",
       "published_at": "2026-10-26T07:00:00+00:00",
