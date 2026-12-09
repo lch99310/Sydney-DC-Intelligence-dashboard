@@ -1,16 +1,8 @@
 {
-  "last_updated": "2026-12-08T12:53:03.370594+00:00",
+  "last_updated": "2026-12-09T14:20:41.591739+00:00",
   "nsw_spot_price": {
-    "current_rrp": 97.68,
+    "current_rrp": 130.0,
     "daily_avg": [
-      {
-        "date": "2025-12-09",
-        "price": 77.67
-      },
-      {
-        "date": "2025-12-10",
-        "price": 75.76
-      },
       {
         "date": "2025-12-11",
         "price": 57.14
@@ -1461,7 +1453,15 @@
       },
       {
         "date": "2026-12-08",
-        "price": 97.68
+        "price": 57.47
+      },
+      {
+        "date": "2026-12-09",
+        "price": 64.3
+      },
+      {
+        "date": "2026-12-10",
+        "price": 130.0
       }
     ],
     "monthly_avg": [
@@ -1515,17 +1515,17 @@
       },
       {
         "month": "2026-12",
-        "price": 102.0
+        "price": 92.88
       }
     ]
   },
   "generation_mix": [],
   "renewable_trend": [],
   "cost_model": {
-    "wholesale_avg_12m": 81.63,
+    "wholesale_avg_12m": 81.62,
     "network_charge_estimate": 50,
     "lgc_price_estimate": 35,
-    "total_all_in_estimate": 166.63,
+    "total_all_in_estimate": 166.62,
     "notes": "NSW 12-month wholesale avg from AEMO PRICE_AND_DEMAND CSV. Network and LGC are static estimates (manually reviewed)."
   }
 }
