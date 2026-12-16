@@ -1,6 +1,55 @@
 {
-  "last_updated": "2026-12-16T02:08:41.555132+00:00",
+  "last_updated": "2026-12-16T16:58:35.340068+00:00",
   "items": [
+    {
+      "id": "c7491e65ca97",
+      "title": "US DOE awards $19.1m in funding to advance AI-powered grid interconnection technologies",
+      "summary": "Funding recipients include GridCARE and Google-backed Tapestry",
+      "url": "https://www.datacenterdynamics.com/en/news/us-doe-awards-191m-in-funding-to-advance-ai-powered-grid-interconnection-technologies/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-16T15:34:49+00:00",
+      "tags": [
+        "energy_policy"
+      ],
+      "relevance_score": 0.1
+    },
+    {
+      "id": "ae5ab136e933",
+      "title": "Anthropic Jumps on $1.9B Sydney Data Center Deal - Briefs Finance",
+      "summary": "Anthropic Jumps on $1.9B Sydney Data Center Deal&nbsp;&nbsp;Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkRCMmVUWlQ2WEtkY0g3SEpfbWQ5QWQtTjhqWU85clI3UWY2bFdjalVCY3FmMHpRUklIYTExRm9NSGdiWmxaRU5UOWlLR1lfdmxCWDlCUmN3WlZxUVhUZ3ViYThlaEg3Z3VNY0w0dllDc0VOWTNnalY5WERBRXJWMXFwVDE1UXp2YVdXcTFEV2xwQQ?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-12-16T14:04:00+00:00",
+      "tags": [
+        "nsw"
+      ],
+      "relevance_score": 0.2
+    },
+    {
+      "id": "d9339a60c0b6",
+      "title": "Anthropic Signs 15-year Lease for 55MW Sydney Data Center Worth About $1.9B - Briefs Finance",
+      "summary": "Anthropic Signs 15-year Lease for 55MW Sydney Data Center Worth About $1.9B&nbsp;&nbsp;Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTIzN0JYQjFHZUt4SXMtb283eG5qbExRNXFZczNJVTZHVUNtdjRFMlI0ekJUODRCWEdjTFJPdXBHZjE1ZzlkN2k2N3BlSC1xSkR2cnc2bXNhbGxkOHB0QTZGRFJIZWNxdkd2OUJ5X0NGeGFfdTNMNWE0UlkzZDI3Rm1xa3VrYnpWWmo5VmZ5dHVydw?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-12-16T11:08:00+00:00",
+      "tags": [
+        "nsw"
+      ],
+      "relevance_score": 0.2
+    },
+    {
+      "id": "6170f8cd2c0e",
+      "title": "Data centre giant AirTrunk lines up renewables to power huge new AI hub - SMH.com.au",
+      "summary": "Data centre giant AirTrunk lines up renewables to power huge new AI hub&nbsp;&nbsp;SMH.com.au",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0Qwa0JKLUJZZHQyOXhWU1dhaUJCSzdSWUZ6YTEzQklIMk1DTk9BWHBVeTZIYUdldDZEcGFIN0xUaEowaDVHTUVsdU4tUE1NNTloUkN5X096REVZYjhlbmRmQmFzRnlHYV9XLXk4aHI0ckpucFNUVDZzYzBaZERYQWFhWnBTZDhPRFI3cGRvTEVxVnhmYkVhMzRWakRpbG9TeVBkdlF0ckVwQ1BScnJVVHp3cE5iOEw2bC0wMzZ3QVREd1F2Vmo1akVDTmt4VHc?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-12-16T05:04:26+00:00",
+      "tags": [
+        "airtrunk",
+        "energy_policy"
+      ],
+      "relevance_score": 0.4
+    },
     {
       "id": "a9cc5a9834ab",
       "title": "Anthropic signs $1.9 billion data center lease in Sydney - Crypto Briefing",
@@ -38,18 +87,6 @@
       "relevance_score": 0.2
     },
     {
-      "id": "6b23e826a920",
-      "title": "Sponsored: Grid or on-site? The AI infrastructure decision",
-      "summary": "With grid interconnection timelines stretching past five years, the choice between waiting for utility capacity and generating your own has never carried higher stakes",
-      "url": "https://www.datacenterdynamics.com/en/opinions/grid-or-on-site-the-ai-infrastructure-decision/",
-      "source": "Data Centre Dynamics",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "tags": [
-        "energy_policy"
-      ],
-      "relevance_score": 0.1
-    },
-    {
       "id": "e6701f1a7510",
       "title": "Anthropic stock climbs on Sydney data center deal and analyst buys - StreetInsider",
       "summary": "Anthropic stock climbs on Sydney data center deal and analyst buys&nbsp;&nbsp;StreetInsider",
@@ -60,18 +97,6 @@
         "nsw"
       ],
       "relevance_score": 0.2
-    },
-    {
-      "id": "d979226f418a",
-      "title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
-      "summary": "Will seek to demonstrate how ammonia can deliver end-to-end power generation",
-      "url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
-      "source": "Data Centre Dynamics",
-      "published_at": "2026-12-15T13:20:34+00:00",
-      "tags": [
-        "equinix"
-      ],
-      "relevance_score": 0.3
     },
     {
       "id": "0e3bcd3c66d5",
@@ -174,6 +199,18 @@
       "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout - Bloomberg.com",
       "summary": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout&nbsp;&nbsp;Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "a6a789e31b20",
+      "title": "Australia's AirTrunk looks beyond Tokyo and Osaka in $20bn Japan expansion - Nikkei Asia",
+      "summary": "Australia's AirTrunk looks beyond Tokyo and Osaka in $20bn Japan expansion&nbsp;&nbsp;Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR2MtUFR5MzdIUVBFQ1F4Ry1wekktSjk4MVZLLXprblFuRzV2Y2t1bFBtbkV1SXl3OUFxZmE2Y3U0aXBXeUhNaHo2VUJQNHRiZVNJSWtaUzE0M0dmcWFVYy1QcE5aM0pOVnhLa2Y0Q0FVcU9ybk1QUHdGaDZkU1p1M1lRc09DVDZCakFtZTdHcXB6eFVUNlJiN0M1TTlpZWpkZGdrMnFZLTZUQ1hmMkIwUEdJdUN3WGllNHJPS3RNTFB1RG12cEFqVkN5T3BVc1JXVU1ObVpDVU4?oc=5",
       "source": "Google News: AirTrunk",
       "published_at": "2026-12-03T08:00:00+00:00",
       "tags": [
@@ -304,10 +341,10 @@
       "relevance_score": 0.3
     },
     {
-      "id": "64ea2e0fa63f",
-      "title": "AirTrunk signs 1GW energy deal with European Energy Australia - Data Center Dynamics",
-      "summary": "AirTrunk signs 1GW energy deal with European Energy Australia&nbsp;&nbsp;Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUdFT19iYXpVdVFQNEtUUnRyWHdRNGhEcl8yY3R6b1dxRlRWMkRubk1qVmQtT2E4LXVXSklIcDNiNWJSdUlXWW93N1E0WjFFaWJENGh6YkhRdGlFM21vVkhYbmVjT1dwRXNGR3NFU1hKaC10VnJmTzZVdWZCSGllZTdPSnRpVGdnM3pWTVlrWmxHeGNjVnAxeVZ6M2pZUThDTUcyUG5zUzE?oc=5",
+      "id": "a318ca4bc708",
+      "title": "260 MW solar project part of AirTrunk, European Energy deal - pv magazine Australia",
+      "summary": "260 MW solar project part of AirTrunk, European Energy deal&nbsp;&nbsp;pv magazine Australia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHQ2UkRpZEZNekhjXzlLMkRieWdJZ1g3ZTFnaXk2R05OTXB1MHF6S0Z0dnJrWWdnZ1Y1eGFYTldQaHpIVVA2R0hhbHc0ODRrZEt4UXhHbnFNM01laFJpSU41STRuYTJRNXhud2NZdE5UMUlrb1UzVEZ6bi1DNVVtNnJhRTNBY3JKSU45S3F0dDlINGk3cEVDMndmeTJBMEN3UW9fV2ZKNlJHWWFf?oc=5",
       "source": "Google News: AirTrunk",
       "published_at": "2026-11-13T08:00:00+00:00",
       "tags": [
@@ -316,10 +353,10 @@
       "relevance_score": 0.3
     },
     {
-      "id": "a318ca4bc708",
-      "title": "260 MW solar project part of AirTrunk, European Energy deal - pv magazine Australia",
-      "summary": "260 MW solar project part of AirTrunk, European Energy deal&nbsp;&nbsp;pv magazine Australia",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHQ2UkRpZEZNekhjXzlLMkRieWdJZ1g3ZTFnaXk2R05OTXB1MHF6S0Z0dnJrWWdnZ1Y1eGFYTldQaHpIVVA2R0hhbHc0ODRrZEt4UXhHbnFNM01laFJpSU41STRuYTJRNXhud2NZdE5UMUlrb1UzVEZ6bi1DNVVtNnJhRTNBY3JKSU45S3F0dDlINGk3cEVDMndmeTJBMEN3UW9fV2ZKNlJHWWFf?oc=5",
+      "id": "64ea2e0fa63f",
+      "title": "AirTrunk signs 1GW energy deal with European Energy Australia - Data Center Dynamics",
+      "summary": "AirTrunk signs 1GW energy deal with European Energy Australia&nbsp;&nbsp;Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUdFT19iYXpVdVFQNEtUUnRyWHdRNGhEcl8yY3R6b1dxRlRWMkRubk1qVmQtT2E4LXVXSklIcDNiNWJSdUlXWW93N1E0WjFFaWJENGh6YkhRdGlFM21vVkhYbmVjT1dwRXNGR3NFU1hKaC10VnJmTzZVdWZCSGllZTdPSnRpVGdnM3pWTVlrWmxHeGNjVnAxeVZ6M2pZUThDTUcyUG5zUzE?oc=5",
       "source": "Google News: AirTrunk",
       "published_at": "2026-11-13T08:00:00+00:00",
       "tags": [
@@ -341,6 +378,18 @@
       "relevance_score": 0.4
     },
     {
+      "id": "e22497bd623b",
+      "title": "AirTrunk and European Energy strike agreement on $1.5b clean power push - AFR",
+      "summary": "AirTrunk and European Energy strike agreement on $1.5b clean power push&nbsp;&nbsp;AFR",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmI1M0hyS3NxN2ZoWXlPWTRrRktqQ3p3LUNHTW9lNkhrYUtWaHBVVldvZUlWVTYzdnREa3MtcHFOanpTTEozYWUzc3VFcnpLWmZTM1l6NmFVck50dURIMFlrQXk2LXAxMHBRdFBrNThZcEctUzBnVnk1R1p5NWRXaVlsQmdfdERWdWt6cUh0TjZTTHZ5WjJKUnVaVkMtSXZWRjFqY3NHVGc4VTQ4SnVKQ01HTmNGclpCUUFUeEJkRU8?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "tags": [
+        "airtrunk"
+      ],
+      "relevance_score": 0.3
+    },
+    {
       "id": "246bece0cb7a",
       "title": "Billionaire Robin Khuda\u2019s AirTrunk To Tap Renewables To Power Australian Data Centers - Forbes",
       "summary": "Billionaire Robin Khuda\u2019s AirTrunk To Tap Renewables To Power Australian Data Centers&nbsp;&nbsp;Forbes",
@@ -354,10 +403,10 @@
       "relevance_score": 0.4
     },
     {
-      "id": "e22497bd623b",
-      "title": "AirTrunk and European Energy strike agreement on $1.5b clean power push - AFR",
-      "summary": "AirTrunk and European Energy strike agreement on $1.5b clean power push&nbsp;&nbsp;AFR",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUmI1M0hyS3NxN2ZoWXlPWTRrRktqQ3p3LUNHTW9lNkhrYUtWaHBVVldvZUlWVTYzdnREa3MtcHFOanpTTEozYWUzc3VFcnpLWmZTM1l6NmFVck50dURIMFlrQXk2LXAxMHBRdFBrNThZcEctUzBnVnk1R1p5NWRXaVlsQmdfdERWdWt6cUh0TjZTTHZ5WjJKUnVaVkMtSXZWRjFqY3NHVGc4VTQ4SnVKQ01HTmNGclpCUUFUeEJkRU8?oc=5",
+      "id": "4e2714221d8d",
+      "title": "Data centre operator AirTrunk secures exclusivity on 1GW Hunter solar, wind and storage projects in Australia - PV Tech",
+      "summary": "Data centre operator AirTrunk secures exclusivity on 1GW Hunter solar, wind and storage projects in Australia&nbsp;&nbsp;PV Tech",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV3E3SHVKcF9rOFRlbkNTekFaUlRGenNqTXJJZUF5dU9mZnM3Rk51eUtSa3VhanJUcW50VGdSVURYQXo1VzJiQXB3N2FXbkgtZk5HUzZPZ1ZBYzdTdll0X3JSLWltSWxsbUNhYm1XZ1FBdnNTR1BTTDkyOWg0VXZ4bjZvV1dJWkZUYk4xdklya1VoTFB2VjFWWHpvNEQ4N3diRHdFSUtwbi0tTDVqMENBNEp2cElKQzVld0JKY0sySjg4M1ZENXl5MG1HVzlMZw?oc=5",
       "source": "Google News: AirTrunk",
       "published_at": "2026-11-12T08:00:00+00:00",
       "tags": [
@@ -391,18 +440,6 @@
       "relevance_score": 0.3
     },
     {
-      "id": "4e2714221d8d",
-      "title": "Data centre operator AirTrunk secures exclusivity on 1GW Hunter solar, wind and storage projects in Australia - PV Tech",
-      "summary": "Data centre operator AirTrunk secures exclusivity on 1GW Hunter solar, wind and storage projects in Australia&nbsp;&nbsp;PV Tech",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV3E3SHVKcF9rOFRlbkNTekFaUlRGenNqTXJJZUF5dU9mZnM3Rk51eUtSa3VhanJUcW50VGdSVURYQXo1VzJiQXB3N2FXbkgtZk5HUzZPZ1ZBYzdTdll0X3JSLWltSWxsbUNhYm1XZ1FBdnNTR1BTTDkyOWg0VXZ4bjZvV1dJWkZUYk4xdklya1VoTFB2VjFWWHpvNEQ4N3diRHdFSUtwbi0tTDVqMENBNEp2cElKQzVld0JKY0sySjg4M1ZENXl5MG1HVzlMZw?oc=5",
-      "source": "Google News: AirTrunk",
-      "published_at": "2026-11-12T08:00:00+00:00",
-      "tags": [
-        "airtrunk"
-      ],
-      "relevance_score": 0.3
-    },
-    {
       "id": "8080fca337f8",
       "title": "AirTrunk secures exclusivity on European Energy Australia renewable projects in Hunter - energynews.pro",
       "summary": "AirTrunk secures exclusivity on European Energy Australia renewable projects in Hunter&nbsp;&nbsp;energynews.pro",
@@ -414,6 +451,18 @@
         "energy_policy"
       ],
       "relevance_score": 0.4
+    },
+    {
+      "id": "eb84a183773c",
+      "title": "CDC files to develop 1.4GW data center campus in Kemps Creek, Australia - Data Center Dynamics",
+      "summary": "CDC files to develop 1.4GW data center campus in Kemps Creek, Australia&nbsp;&nbsp;Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWlKdjg1ZU1ENFlSSDU5STBOR2c0eEVZc096YUVvNFdTeGt3UUJWYWk3NGlBWHZoZDB1Q3NyclM1U1ptUWF6MWFrWVNVaGcyamt1amtKeUxvSktHaGRKUHZYejU0djFyZm9kUzhvQVNxcjJDbzFVV3dPVXF2dUxhS3hodE1vTS1nX2lfek5vakttUVE5N2VjdmVqbDVhMjNIb180U2U5NkJvUGFibjU3OExpcw?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "tags": [
+        "cdc"
+      ],
+      "relevance_score": 0.3
     },
     {
       "id": "8e6d95c917d0",
@@ -577,18 +626,6 @@
       "relevance_score": 0.2
     },
     {
-      "id": "64cfdbcd88a9",
-      "title": "Stockland drops the AI data center from its Sydney golf course redevelopment after residents' campaign - MLQ.ai",
-      "summary": "Stockland drops the AI data center from its Sydney golf course redevelopment after residents' campaign&nbsp;&nbsp;MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMndMUGJjaUNVSWFadXRWQ0dtb0g3cFM5dWF5a1djdGdpU0VuVmpJd2tsSkNIVTlBVUNRc2xaV3JJd25aVTVuYmF5SE9ndUJDd1JJSkRZSFVmVGo0ZkxucGRYYWJBWEVST2g4MnpUQlJuLTJ5ZEVVQUJjYzZjam1rTHFVS1dYN25sOUNEVmxQYXpzcUhJY2RPbmhSZlFmMDltQUhOMGRwc29hX29DMHFfWVZCV0xYRGNNTVp0N1VHOA?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-11-08T08:00:00+00:00",
-      "tags": [
-        "nsw"
-      ],
-      "relevance_score": 0.2
-    },
-    {
       "id": "def385f6c7b9",
       "title": "Stockland Scraps Sydney Data Center Plans After Local Backlash - Bloomberg",
       "summary": "Stockland Scraps Sydney Data Center Plans After Local Backlash&nbsp;&nbsp;Bloomberg",
@@ -605,19 +642,6 @@
       "title": "NEXTDC Relocates FY26 AGM Venue to Hilton Sydney on 20 November 2026 - Kalkine",
       "summary": "NEXTDC Relocates FY26 AGM Venue to Hilton Sydney on 20 November 2026&nbsp;&nbsp;Kalkine",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZWpuTDBubE1naXFZbW9xV25pNXhGdkFVemdibm9PODE2R0RDcW1oN0tIMHVndTBwWjBVZnptTWNJRmFLakhINFFYZ0JHeU1YekF4UndPTm9Lc1dHLWZCR1RBc0JlN0ZHOFpHVm8xQnpiN2ZodXlfWU5DMkhPdkRqU2pjVXk3ZE9rV2xTTkJ5dDJmY0VYYmQzaXk3a3haOVlsLVllX1FqcWhvX0h3NTZF?oc=5",
-      "source": "Google News: NEXTDC",
-      "published_at": "2026-11-06T08:00:00+00:00",
-      "tags": [
-        "nextdc",
-        "nsw"
-      ],
-      "relevance_score": 0.5
-    },
-    {
-      "id": "443d6e34af69",
-      "title": "NEXTDC Moves FY26 AGM Venue to Hilton Sydney - The Globe and Mail",
-      "summary": "NEXTDC Moves FY26 AGM Venue to Hilton Sydney&nbsp;&nbsp;The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSW5MWjhCQ3dETWMyOFkzcDRJLTRfaXAxS01MVE82YVduMFppVEhmTURSSElLb1RmcW9HQklWcEp5UmpMc0ZYT1FPOGY3TlZHMF9YZFlGVldIdWt0a2I3TVlOazJ3NUZacUd0N1VOdTFBWGQxV2RBUXY2TENXdVFDLU93a2JZRXdHbDQxXzd1WEZfNDFWVDBYdGtPVE1NZkFULVhRS0xRY0JDNzdwVGltMHJOUFNzMnN1RlBlOFRxcXAxRndOdTFGRzRB?oc=5",
       "source": "Google News: NEXTDC",
       "published_at": "2026-11-06T08:00:00+00:00",
       "tags": [
@@ -777,10 +801,10 @@
       "relevance_score": 0.4
     },
     {
-      "id": "06d67013f0fc",
-      "title": "A$4.25 Billion Green Loan to Fund AirTrunk Australia Data Centre Expansion in Sydney - Construction Review",
-      "summary": "A$4.25 Billion Green Loan to Fund AirTrunk Australia Data Centre Expansion in Sydney&nbsp;&nbsp;Construction Review",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMy1OUkhINnloa0dFREh3XzZ2YjNVUUJYTklXZkFPRmlpcjVoYi13TjFjZ0t6NHJuVjl3UkdPdWY0ZFZJeTlzTjBTRTI5YnZrS214WEswUkY1MEpfbVh6WnZaNVRGYTVNLUtfOTJHVXcyY2EzcmVESmRFdFFUUXFDWjBmUUw1OFMzVkdkQUM0aE9mbUQxdDVNYlNVVkZvQXdpdlVHVnNNSGpkWGp5STlPMy1IbllsbzVSTHlhN21n?oc=5",
+      "id": "842d023d7d89",
+      "title": "AirTrunk secures AU$4.25 billion green loan for Sydney data center campus - Data Center Dynamics",
+      "summary": "AirTrunk secures AU$4.25 billion green loan for Sydney data center campus&nbsp;&nbsp;Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUxsbXQyY25lam5fak93VC1PXzA5UlpiZk0yNl9aNnp5WGcxXzI1dUEwNHlLMUh1eGhSSm90WEY5VUN1aG5FTml5b1Q4MkhubGtOT0c5S3NCcElOcEIwV0t5NnhiNXEwTk5MM3NSTGRhV0tVYms5NS1sRGNTR3hxVWFJNk41c2JrUnVXZE8yWFdoc3ZQOWM1cU1BSkl6eGNuN1ViTmt4VFAwOXRiclZkNkNrVUt0UQ?oc=5",
       "source": "Google News: AirTrunk",
       "published_at": "2026-10-27T07:00:00+00:00",
       "tags": [
@@ -802,19 +826,6 @@
       "relevance_score": 0.3
     },
     {
-      "id": "842d023d7d89",
-      "title": "AirTrunk secures AU$4.25 billion green loan for Sydney data center campus - Data Center Dynamics",
-      "summary": "AirTrunk secures AU$4.25 billion green loan for Sydney data center campus&nbsp;&nbsp;Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUxsbXQyY25lam5fak93VC1PXzA5UlpiZk0yNl9aNnp5WGcxXzI1dUEwNHlLMUh1eGhSSm90WEY5VUN1aG5FTml5b1Q4MkhubGtOT0c5S3NCcElOcEIwV0t5NnhiNXEwTk5MM3NSTGRhV0tVYms5NS1sRGNTR3hxVWFJNk41c2JrUnVXZE8yWFdoc3ZQOWM1cU1BSkl6eGNuN1ViTmt4VFAwOXRiclZkNkNrVUt0UQ?oc=5",
-      "source": "Google News: AirTrunk",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "tags": [
-        "airtrunk",
-        "nsw"
-      ],
-      "relevance_score": 0.5
-    },
-    {
       "id": "6f3bf97a4aee",
       "title": "AirTrunk secures $4.25 billion loan amid $75 billion Australian data centre splurge - Forbes Australia",
       "summary": "AirTrunk secures $4.25 billion loan amid $75 billion Australian data centre splurge&nbsp;&nbsp;Forbes Australia",
@@ -825,6 +836,19 @@
         "airtrunk"
       ],
       "relevance_score": 0.3
+    },
+    {
+      "id": "06d67013f0fc",
+      "title": "A$4.25 Billion Green Loan to Fund AirTrunk Australia Data Centre Expansion in Sydney - Construction Review",
+      "summary": "A$4.25 Billion Green Loan to Fund AirTrunk Australia Data Centre Expansion in Sydney&nbsp;&nbsp;Construction Review",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMy1OUkhINnloa0dFREh3XzZ2YjNVUUJYTklXZkFPRmlpcjVoYi13TjFjZ0t6NHJuVjl3UkdPdWY0ZFZJeTlzTjBTRTI5YnZrS214WEswUkY1MEpfbVh6WnZaNVRGYTVNLUtfOTJHVXcyY2EzcmVESmRFdFFUUXFDWjBmUUw1OFMzVkdkQUM0aE9mbUQxdDVNYlNVVkZvQXdpdlVHVnNNSGpkWGp5STlPMy1IbllsbzVSTHlhN21n?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-10-27T07:00:00+00:00",
+      "tags": [
+        "airtrunk",
+        "nsw"
+      ],
+      "relevance_score": 0.5
     },
     {
       "id": "9e390e2d3b05",
@@ -977,18 +1001,6 @@
       "relevance_score": 0.1
     },
     {
-      "id": "b192f3a4c45e",
-      "title": "Nextdc Claws Back Losses after Profit Warning Prompts Plunge - Bloomberg.com",
-      "summary": "Nextdc Claws Back Losses after Profit Warning Prompts Plunge&nbsp;&nbsp;Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzFQNW5GUWpqSG5TT01DcDF0eU5qMXhaRHQ4eEF4ak5VQk1CRXdSeUVuWUNqM2d1c1hxQWtKbGpFcmZCM2VpSl9FUzBWc2M4ZmQwOUw5TVRKMVpvaklybFJaT2J6UHNuN2RacktfTFZkaTMyajJfV3c4MGZZV19SY0d6ZklFOHVQRlN5b1NDQ2tmX204eG1hczg5d3ZvSlpTVlR3TmZLbmtfWkRHdl9kUQ?oc=5",
-      "source": "Google News: NEXTDC",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "tags": [
-        "nextdc"
-      ],
-      "relevance_score": 0.3
-    },
-    {
       "id": "b6c04894dc01",
       "title": "NextDC: Neighbourhood power pole dispute wipes billions in value off Australian data centre giant - Nine.com.au",
       "summary": "NextDC: Neighbourhood power pole dispute wipes billions in value off Australian data centre giant&nbsp;&nbsp;Nine.com.au",
@@ -1037,11 +1049,11 @@
       "relevance_score": 0.3
     },
     {
-      "id": "81e5691dd394",
-      "title": "Nextdc\u2019s Data Center Delays Sound Warning for Industry - Bloomberg",
-      "summary": "Nextdc\u2019s Data Center Delays Sound Warning for Industry&nbsp;&nbsp;Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclhfMHItaHN1eWJTc0JZdUktbFdpb3BMSDB4OHl2eVNZNGd5NG1PQm1SRTBNdWNBZXRVdlk3Q0VGemdzeG9zNHNSX09GdUs0RWVETE5kVFd4LUZqeXVTbzJzVDdudm5GMmMwYWhaYmh0dlpwYU5xbDloa0tkUkxMM3dtQkEzNUlHZGphYU9vNFNqQkxIZXQtVW5jZkFYQkV6Q3c0UmNkcUxtUC02RXY2ckNoRzl5Zw?oc=5",
-      "source": "Google News: Sydney DC",
+      "id": "b192f3a4c45e",
+      "title": "Nextdc Claws Back Losses after Profit Warning Prompts Plunge - Bloomberg.com",
+      "summary": "Nextdc Claws Back Losses after Profit Warning Prompts Plunge&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzFQNW5GUWpqSG5TT01DcDF0eU5qMXhaRHQ4eEF4ak5VQk1CRXdSeUVuWUNqM2d1c1hxQWtKbGpFcmZCM2VpSl9FUzBWc2M4ZmQwOUw5TVRKMVpvaklybFJaT2J6UHNuN2RacktfTFZkaTMyajJfV3c4MGZZV19SY0d6ZklFOHVQRlN5b1NDQ2tmX204eG1hczg5d3ZvSlpTVlR3TmZLbmtfWkRHdl9kUQ?oc=5",
+      "source": "Google News: NEXTDC",
       "published_at": "2026-10-21T07:00:00+00:00",
       "tags": [
         "nextdc"
@@ -1089,6 +1101,18 @@
       "title": "GreenSquare launches first phase of data center campus in Sydney, Australia - Data Center Dynamics",
       "summary": "GreenSquare launches first phase of data center campus in Sydney, Australia&nbsp;&nbsp;Data Center Dynamics",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRzFYYTlJb0NkQzdSYWpTbHVfWTBmRWJCcERub0xSMk9tYllodzVmb1gwbmcwbWx0NDNGanpDZTdTR2VUb3NIaGVoUHdvbWFVYzlhbGYySVkwNHcxeEdCUWVtSVduSFNGNWo5OVFVUENmRXBId29UWkY1R1h2YW1rb2xzNmtKRm5xY0tzMlNwTWtCMUxZVWk4eGl5b01nMXRxc2oyeEc0bmJQMTk3UnVhNWxDR0ZGWXlUc0E?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-10-19T07:00:00+00:00",
+      "tags": [
+        "nsw"
+      ],
+      "relevance_score": 0.2
+    },
+    {
+      "id": "ad5578fd9b82",
+      "title": "GreenSquare turns a 1995 Sydney data centre into an AI facility - Certified Strategic",
+      "summary": "GreenSquare turns a 1995 Sydney data centre into an AI facility&nbsp;&nbsp;Certified Strategic",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRVhGaHM5NkphMkZURjh2NjA4SWhETmVBQWJPbHpnYVdPbzEyRjlxVnFlYXpDOHJnbmI0NTVYSU82dXFid2o2bXhHSEpSUFZFRENXUDZSUTRXLVJ4dDdVbU5kd2ZPQmpyM3BaSll6RlZtZE5Zd1YxanRkRlpod21ISXpmSHRzMmRZYm1NQjdWZUNwTzhndmxJY1lfbmI?oc=5",
       "source": "Google News: Sydney DC",
       "published_at": "2026-10-19T07:00:00+00:00",
       "tags": [
@@ -1205,30 +1229,6 @@
         "telstra"
       ],
       "relevance_score": 0.5
-    },
-    {
-      "id": "089642e49512",
-      "title": "Goodman's Japanese data centre comes under fire following Sydney site setback - Reuters",
-      "summary": "Goodman's Japanese data centre comes under fire following Sydney site setback&nbsp;&nbsp;Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRm9Oc29yazhIOVhUdDRHZVB1LTRwbEY4bFl4cDlnYTZrdm5Pck9aSVZtTTJIUmRST2NVSFJIMEkyMVZ0TDBFdDY2YXY0ZVlSRnFuTnp4RThSUEc0UVAyOTVCcmdQaEhob0hTTU1TbW9wcW5Vd1VfekR6NnhNX0Vkb19BaEpqbXhlSHBwM2dFSlU0YXZiRzhHdWxXTGdwQmQ4ZTRzVHJ3REV1bUZFWk50eVJiSXpRdEJxRlRYa2VPSzBNelItOVlNYXdsMA?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "tags": [
-        "nsw"
-      ],
-      "relevance_score": 0.2
-    },
-    {
-      "id": "4385833ebba5",
-      "title": "Microsoft Wins Govt Approval for $902M Sydney Data Centre After Goodman Retreat - Mingtiandi",
-      "summary": "Microsoft Wins Govt Approval for $902M Sydney Data Centre After Goodman Retreat&nbsp;&nbsp;Mingtiandi",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnNUUFdKY2tDWlpTeUoxcDJZUmJSODhvR0pEZFhBMExMblJwYXk2cmkyQ0V2c2tfSEpCR29hRTRsWklGQ2JDMHo3eXpZU1BzcHFFRmxDNVpWX0ZzQnhyQ0FLT3R6TTVaNkhGcFd1Qk4ySkFCU3Q3TVgwbWNHeTRBUkRtRWUyZUJhaEdWb0pTd0NTMDlXWVhJM3lzRWN3S3hXMTc2bF9rUQ?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-10-05T07:00:00+00:00",
-      "tags": [
-        "nsw"
-      ],
-      "relevance_score": 0.2
     }
   ]
 }
