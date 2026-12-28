@@ -1,18 +1,17 @@
 {
-  "last_updated": "2026-12-27T12:57:36.490191+00:00",
+  "last_updated": "2026-12-28T16:07:28.693006+00:00",
   "items": [
     {
-      "id": "f723b35d0741",
-      "title": "Anthropic Set to Lease Space at AirTrunk\u2019s $2.4B NSW Data Centre - Mingtiandi",
-      "summary": "Anthropic Set to Lease Space at AirTrunk\u2019s $2.4B NSW Data Centre&nbsp;&nbsp;Mingtiandi",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVY1c0x3NHJ1czZpUVNlSEctSUpybFhKcjQ2VU00X3psY3IxT3pBZGxBbDFiWVk1dFpBLUw0dDhhRUNRcjNiYUFNUDgzYmlLWVNLajNWMENVRlBiNnBkdHBvdFhkTWpzQzZUeWtKQjRQd2hDbDJHaUYya2ZWWnNuU3pZZndLdnhIcHRuLXoyVnh5YThQak5MdXhpa1Nad0tyRTZCeloyLUJNOFV4VThwMGJ3WURrdw?oc=5",
-      "source": "Google News: AirTrunk",
-      "published_at": "2026-12-24T11:46:02+00:00",
+      "id": "cccda3cad1cf",
+      "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "summary": "Yet to be deployed in live grid operations",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+      "source": "Data Centre Dynamics",
+      "published_at": "2026-12-28T08:01:07+00:00",
       "tags": [
-        "airtrunk",
-        "nsw"
+        "energy_policy"
       ],
-      "relevance_score": 0.5
+      "relevance_score": 0.1
     },
     {
       "id": "2912fee72964",
@@ -39,36 +38,12 @@
       "relevance_score": 0.1
     },
     {
-      "id": "04a6b119a6c4",
-      "title": "Anthropic's bid to lease AirTrunk data center in Australia gets ACCC waiver - MLex",
-      "summary": "Anthropic's bid to lease AirTrunk data center in Australia gets ACCC waiver&nbsp;&nbsp;MLex",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSHlwZXFmUTNIbGJ4WEdjQ1o0cXotR2FkcXI4NkgzOHV5bFB4U3VydEVyd3FyYXlDcHo5MXc1TWJfa0hRam9BXzVYU1ZkU1ZMaDZ1SDNxanc3LUNFNHhLMWg4TU1JNWt2NnRlY0Z1UlBNUmZEODNhQTd0MXZicEttTTZPT2ZpU25kYlhyVUwzTzhYdHZoWDYyem9IOVNodzAwRlB4dEY3ZTRMREtIT1dkelF5cDU3cnJLbHfSAVpBVV95cUxQLW9COU50OVpwRXZlbUYxcW5KMXZxSWE5eGw3VEJuU1NmWWh1RzNOMGRkeVNLWXNNdGJWWG5oX2RvT1NsR0hYY0VJbHZEeWNSUmhIYlAweW1FQkE?oc=5",
-      "source": "Google News: AirTrunk",
-      "published_at": "2026-12-23T00:46:57+00:00",
-      "tags": [
-        "airtrunk"
-      ],
-      "relevance_score": 0.3
-    },
-    {
       "id": "024961fabae7",
       "title": "NextDC faces investor lawsuit after M3 power delays triggered a 42% share-price plunge - Latin Times",
       "summary": "NextDC faces investor lawsuit after M3 power delays triggered a 42% share-price plunge&nbsp;&nbsp;Latin Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMUVHN1Q3ZnpLRC1QUzVzdk1zOC1tVXlmS05WS0RCbXJCekRyTzJNV1dTVWl3NmdWcUo0WVhELUdPbzRvdzV0dmYwQjhvNU85Tm9iQi1peEhTVFpZa0xYTzRWcE43RERaSGlQN3VoOHp5N1VRVER6NHg4TUFDQk5NYmFUY0g?oc=5",
       "source": "Google News: NEXTDC",
       "published_at": "2026-12-21T15:27:02+00:00",
-      "tags": [
-        "nextdc"
-      ],
-      "relevance_score": 0.3
-    },
-    {
-      "id": "1d893eb273dc",
-      "title": "Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters",
-      "summary": "Investors sue Australian data centre developer NextDC over 42% share price crash&nbsp;&nbsp;Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5",
-      "source": "Google News: NEXTDC",
-      "published_at": "2026-12-21T13:41:44+00:00",
       "tags": [
         "nextdc"
       ],
@@ -168,7 +143,7 @@
       "summary": "AirTrunk, European Energy Australia sign Victorian agreement&nbsp;&nbsp;Energy News Bulletin",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcXlxRXl6QjFhZFdjR2puXzB1QUtfUFZneG5ta2ZJaWNtZ1F5UjlMUy1ub0NaRnNlRmQ0NGNmVDkwQ3lVRkpBcVBZc0N4bnlpV3hqZHBMSjVSbzk3TWRXdFo2a0h2T3ZtazFZZHRZRklIbDVqQnl5RmpBRlpZT1NmUUFpQ1dhMXpSdHJlT3RSZDVmaGZpQnNfXzhHdkRVMlpXOXJOODZpNm5EX1BQejViZl9ZMGxPY2RxYjkwUExIOFdFcFhDcWRxNlJ1NkhBLW8?oc=5",
       "source": "Google News: AirTrunk",
-      "published_at": "2026-12-18T08:13:32+00:00",
+      "published_at": "2026-12-18T08:00:00+00:00",
       "tags": [
         "airtrunk"
       ],
@@ -200,18 +175,6 @@
       "relevance_score": 0.3
     },
     {
-      "id": "d9339a60c0b6",
-      "title": "Anthropic Signs 15-year Lease for 55MW Sydney Data Center Worth About $1.9B - Briefs Finance",
-      "summary": "Anthropic Signs 15-year Lease for 55MW Sydney Data Center Worth About $1.9B&nbsp;&nbsp;Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTIzN0JYQjFHZUt4SXMtb283eG5qbExRNXFZczNJVTZHVUNtdjRFMlI0ekJUODRCWEdjTFJPdXBHZjE1ZzlkN2k2N3BlSC1xSkR2cnc2bXNhbGxkOHB0QTZGRFJIZWNxdkd2OUJ5X0NGeGFfdTNMNWE0UlkzZDI3Rm1xa3VrYnpWWmo5VmZ5dHVydw?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-12-16T11:08:00+00:00",
-      "tags": [
-        "nsw"
-      ],
-      "relevance_score": 0.2
-    },
-    {
       "id": "6170f8cd2c0e",
       "title": "Data centre giant AirTrunk lines up renewables to power huge new AI hub - SMH.com.au",
       "summary": "Data centre giant AirTrunk lines up renewables to power huge new AI hub&nbsp;&nbsp;SMH.com.au",
@@ -225,24 +188,12 @@
       "relevance_score": 0.4
     },
     {
-      "id": "796273666ce6",
-      "title": "Anthropic Takes 15-Year Lease on Sydney Data Center - The Defiant",
-      "summary": "Anthropic Takes 15-Year Lease on Sydney Data Center&nbsp;&nbsp;The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUHhKRWl4UWhOeHA3OVFvS1NxWlZHVkJzSi16UnFpMUJ2eDNQMFhkX1RYSzExT1JSOEp1RUJqQ0JpYVpyRVBfWmZBNXMyTVBQV3BCQTZOWlBUMzV2bXN4eFd4dDNzczZZd3lyRlFmcV9WYnVjZ2oyMzlWNWFIZ3dERXlsQWYyMlNPVjJLbjhR?oc=5",
+      "id": "d9339a60c0b6",
+      "title": "Anthropic Signs 15-year Lease for 55MW Sydney Data Center Worth About $1.9B - Briefs Finance",
+      "summary": "Anthropic Signs 15-year Lease for 55MW Sydney Data Center Worth About $1.9B&nbsp;&nbsp;Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTIzN0JYQjFHZUt4SXMtb283eG5qbExRNXFZczNJVTZHVUNtdjRFMlI0ekJUODRCWEdjTFJPdXBHZjE1ZzlkN2k2N3BlSC1xSkR2cnc2bXNhbGxkOHB0QTZGRFJIZWNxdkd2OUJ5X0NGeGFfdTNMNWE0UlkzZDI3Rm1xa3VrYnpWWmo5VmZ5dHVydw?oc=5",
       "source": "Google News: Sydney DC",
-      "published_at": "2026-12-15T19:34:16+00:00",
-      "tags": [
-        "nsw"
-      ],
-      "relevance_score": 0.2
-    },
-    {
-      "id": "a9cc5a9834ab",
-      "title": "Anthropic signs $1.9 billion data center lease in Sydney - Crypto Briefing",
-      "summary": "Anthropic signs $1.9 billion data center lease in Sydney&nbsp;&nbsp;Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvVzJpckJOOE1udFdCODBndVhHLV90blRqTnYtMGd0UmlIRzBON0w0LWg2SjZkNU5talpmcEM5YU94TVFZM2lJUE1yczlIT1JKRDE3R3ZfM2dUVHVYTGFXWV8xQnBzby11UkhyQlVxYktyeWpueDZmdnd4N2o?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-12-15T19:21:16+00:00",
+      "published_at": "2026-12-16T08:00:00+00:00",
       "tags": [
         "nsw"
       ],
@@ -307,6 +258,18 @@
         "airtrunk"
       ],
       "relevance_score": 0.3
+    },
+    {
+      "id": "b412b5ecf8eb",
+      "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor - Data Center Dynamics",
+      "summary": "Vocus-occupied data center in Sydney sold to Australian real estate investor&nbsp;&nbsp;Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmpPelRDOFZuTnByaGVfeHFNOTEyMkxsYl9SR2otc00yS1lwNW5fY0hCWG9qV1FCajZkQUVhcFEwMXEzdmRhNEZ5VW5PYUYxZDBTNEw1QUg5c2djQXg0SU4zVGR0SWtUNHFYd3U4bTI5Yi1CWWZyRE9vNENPZ25PQnM3bV82T1Z6UnVUZHZSMTlFUjNYUUVCbmhMRVN5aU5PbUpMRGpObGNXRVNEbVM2SmFQRmVaU3FiN2RpRg?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "tags": [
+        "nsw"
+      ],
+      "relevance_score": 0.2
     },
     {
       "id": "d7dc51721cd6",
@@ -742,6 +705,19 @@
       "relevance_score": 0.5
     },
     {
+      "id": "e67acb1e09e9",
+      "title": "Stockland dumps Sydney airport data centre, AirTrunk plan nixed - The Australian",
+      "summary": "Stockland dumps Sydney airport data centre, AirTrunk plan nixed&nbsp;&nbsp;The Australian",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTnFrSTlMMGlTMkthZ01uLXdjNF93N24waFRCWUFtWlRkcW8wYmJuS2FZbm5oaFhFcUZyTFNVVkd2TE1qcmQxQjhUTEJnUHFtNUFKZ05WclhGNzBpZWZocDBGWWdJVl94bTFCQmY5bjhfYUtUSU9GcFR6SGw2aExJSVIwSXJqNGpLQkRSZEJlWVlLcFl2SlV4ZEdNUlRBWk41VEl1OWNzYVo4LWtoRFR2dUpFd1JPRzg4YTFLR0FWNzJwT0RBNFQ2UTFjWHRtaUtWTGhmOW1OUG1FZ0JpWktzMg?oc=5",
+      "source": "Google News: AirTrunk",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "tags": [
+        "airtrunk",
+        "nsw"
+      ],
+      "relevance_score": 0.5
+    },
+    {
       "id": "e281b1f22a15",
       "title": "NextDC pauses uncontracted projects after Australian data centre woes - Reuters",
       "summary": "NextDC pauses uncontracted projects after Australian data centre woes&nbsp;&nbsp;Reuters",
@@ -767,21 +743,9 @@
       "relevance_score": 0.5
     },
     {
-      "id": "62815a2e48e7",
-      "title": "NextDC pauses uncontracted projects after Australian data centre woes - Yahoo Finance",
-      "summary": "NextDC pauses uncontracted projects after Australian data centre woes&nbsp;&nbsp;Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1BpZVo3dUdfVEo0V2FNallqaHprUWVyM3A0UTdaXzJ4Szc0RVdVSDhuQmVxV3FjVk1RR0Z1SGpGRjZiVkxqc19sbGI3MTRUZnV3UVJMQkpYWXNGZk53N0NBWTYyRkEza1FURU85ejY5bHJIZVVjRzlFLXRVcnY2d01Oa2lrYnRMNldXMEluMEgwUjVYV2cycVF4WllmaEtFc1hfamxqVV9lb3c?oc=5",
-      "source": "Google News: Sydney DC",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "tags": [
-        "nextdc"
-      ],
-      "relevance_score": 0.3
-    },
-    {
-      "id": "1ed6c4ab6868",
-      "title": "Digital Realty, Goodman Buy 9.9% of NEXTDC in Stock Market Raid - Bloomberg",
-      "summary": "Digital Realty, Goodman Buy 9.9% of NEXTDC in Stock Market Raid&nbsp;&nbsp;Bloomberg",
+      "id": "3a6f06dc2b2e",
+      "title": "Digital Realty, Goodman Buy 9.9% of NEXTDC in Stock Market Raid - Bloomberg.com",
+      "summary": "Digital Realty, Goodman Buy 9.9% of NEXTDC in Stock Market Raid&nbsp;&nbsp;Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlQtUDc5SHBHZ2MwYS02b1prNUtZY3JBM09NeTd6TW9LYlJUZjlQXzkyMFpBRmFyalZYTGExRHY2RE5zdFZTNGZIa3hQQXUwLUFyMl9JcXVVQkt0bGVDY2NsOXhRb2g0TnREMDNiLU80amdkNEtBc3kzQmRKQ0c5S1RZRW82T3IxMGhRektVc2M1bXFsb21vLUxCOWcycUEtbktrNEJodWtnUW93RjcxRmNn?oc=5",
       "source": "Google News: NEXTDC",
       "published_at": "2026-11-08T08:00:00+00:00",
@@ -1129,9 +1093,9 @@
       "relevance_score": 0.3
     },
     {
-      "id": "2168ca4fd417",
-      "title": "Nextdc CEO to Forgo Bonus After Australia Data Center Delay - Bloomberg.com",
-      "summary": "Nextdc CEO to Forgo Bonus After Australia Data Center Delay&nbsp;&nbsp;Bloomberg.com",
+      "id": "305284827c69",
+      "title": "Nextdc CEO to Forgo Incentives After Australia Data Center Delay - Bloomberg.com",
+      "summary": "Nextdc CEO to Forgo Incentives After Australia Data Center Delay&nbsp;&nbsp;Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMU9nZGFBem9LVkFmV2J4S3F0aTBvUHJSZ0E1SjVqU2gxeFZ1XzVaUDhmYjZJNDBGeHNsaDZOaTFmWmdTRG9wTFFCMVVWaWhidWFUdWxSVUV0aG5aVUpGb3ZPOXVzczFhZ3NjQjNnMGU2ZmNWMl9UODE5NmRudWU1b1I3am5xeS1wWHBlTzhyeDhrOElGOXV2X1RPQ2dQUkhkcDlMQThJWW5pY2FuQlQ4emZrNjIxQQ?oc=5",
       "source": "Google News: NEXTDC",
       "published_at": "2026-10-25T07:00:00+00:00",
@@ -1189,6 +1153,19 @@
       "relevance_score": 0.3
     },
     {
+      "id": "9f39b33ec411",
+      "title": "Lane Cove bid is first to quit NSW data centre fast-track - Certified Strategic",
+      "summary": "Lane Cove bid is first to quit NSW data centre fast-track&nbsp;&nbsp;Certified Strategic",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUd1QzNFU3NMeFNJRzRuZGstc3FMQmxqSUstbEdvekZRZ09OOEtMeWk2U193cVNmTFk2OE0tNkI3Y0JoQ0ZURE1sNFFoaDdla2FnTE83b0gzMFRHS09GMFJUUkNpVHAzX1hhWWdtNnU3Y2VrYm1GWU4zZUlkeUhLMDZFazNFQ0IyZGpzeVVmRUEwSTNX?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "tags": [
+        "north_shore",
+        "nsw"
+      ],
+      "relevance_score": 0.4
+    },
+    {
       "id": "c98cee6aee58",
       "title": "Nextdc\u2019s Data Center Delays Sound Warning for Industry - Bloomberg.com",
       "summary": "Nextdc\u2019s Data Center Delays Sound Warning for Industry&nbsp;&nbsp;Bloomberg.com",
@@ -1231,6 +1208,31 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWEtVdWF2eW9yd3hzV3RfMXVRVDhZbXZhNWVUdlBQaC1JTmVWaDlTZ2xjMi1CdV9RWDJkNDJKb1psdVVrb3ZESTdiTWs2TXRUS19Sb1hkdHZUMGNZQnhnUEdhc2FnbUkzTVpRTENGckFRaWF3SlBDSDhkOEl1RGdWQXRRSXpUTVpYZHdyemFxTlNQanZPSVltWEVHQmc5aXFZSktYb3NlLXp5NnUtcVB6aA?oc=5",
       "source": "Google News: NEXTDC",
       "published_at": "2026-10-21T07:00:00+00:00",
+      "tags": [
+        "nextdc"
+      ],
+      "relevance_score": 0.3
+    },
+    {
+      "id": "2440ad461a36",
+      "title": "Lane Cove bid is first to quit NSW data centre fast-track - Certified Strategic",
+      "summary": "Lane Cove bid is first to quit NSW data centre fast-track&nbsp;&nbsp;Certified Strategic",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUd1QzNFU3NMeFNJRzRuZGstc3FMQmxqSUstbEdvekZRZ09OOEtMeWk2U193cVNmTFk2OE0tNkI3Y0JoQ0ZURE1sNFFoaDdla2FnTE83b0gzMFRHS09GMFJUUkNpVHAzX1hhWWdtNnU3Y2VrYm1GWU4zZUlkeUhLMDZFazNFQ0IyZGpzeVVmRUEwSTNX?oc=5",
+      "source": "Google News: Sydney DC",
+      "published_at": "2026-10-21T07:00:00+00:00",
+      "tags": [
+        "north_shore",
+        "nsw"
+      ],
+      "relevance_score": 0.4
+    },
+    {
+      "id": "8258867e0315",
+      "title": "Nextdc Shares Plunge 44% After Public Backlash Hits Data Center - Bloomberg.com",
+      "summary": "Nextdc Shares Plunge 44% After Public Backlash Hits Data Center&nbsp;&nbsp;Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2cycW1CNXNjRGR3blYyX0w5SWpPYURMTUFCQ1l6M1lJRUlPcHB6NHM3MncxQy1wYXBkeW12eC1lTmJHMXhPNWJUeXNTcFR3cEZLMmlCamtNcEZCbHpLbVN2aXJNM0lDWmZKemsyX0p3N05hMXBVdVFiOEhrQl82ZVBMRWFmanZqUHJabnQzUWJFYnI3Sl9QVGprLVNSVDFxNFlkb0dSX1JBMVZrY2NwMVM2ams?oc=5",
+      "source": "Google News: NEXTDC",
+      "published_at": "2026-10-20T07:00:00+00:00",
       "tags": [
         "nextdc"
       ],
